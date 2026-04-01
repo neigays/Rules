@@ -17,6 +17,8 @@ dns:
     - 119.29.29.29
     - 223.5.5.5
     - 223.6.6.6
+  nameserver-policy:
+    '*.oix_nodes.com': '106.53.6.121'
   # interface-name: WLAN
 
 # Clash for Windows
